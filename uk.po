@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-12-16 05:51+0000\n"
+"PO-Revision-Date: 2026-12-16 06:51+0000\n"
 "Last-Translator: Oleh Vasylenko "
 "<synapse.ova@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/"
@@ -37,7 +37,7 @@ msgstr "Дані"
 #: package/analyses/surveyPlot.menuGroup
 #: surveyPlot/options.menuGroup
 msgid "Exploration"
-msgstr "Дослідження"
+msgstr "Огляд"
 
 #: surveyPlot/options/labels.title
 #: surveyPlot/ui[2][0][1][0].label
