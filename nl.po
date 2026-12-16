@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
 "PO-Revision-Date: 2026-12-16 05:51+0000\n"
-"Last-Translator: Jonathon Love <jonathon-"
-"love@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Deleted User <deleted-"
+"135493@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/jamovi/surveymv-"
 "i18n/nl/>\n"
 "Language: nl\n"
@@ -23,7 +23,7 @@ msgstr "Box plot"
 
 #: surveyPlot/ui[3].label
 msgid "Continuous Plots"
-msgstr "Continue grafieken"
+msgstr "Doorgaande Plots"
 
 #: surveyPlot/options/freq/count.title
 msgid "Counts"
