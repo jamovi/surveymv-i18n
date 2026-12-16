@@ -1,8 +1,9 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-06-27 06:01+0000\n"
-"Last-Translator: Jonathon Love <jon@thon.cc>\n"
+"PO-Revision-Date: 2026-12-16 05:51+0000\n"
+"Last-Translator: Oleh Vasylenko "
+"<synapse.ova@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/"
 "surveymv-i18n/uk/>\n"
 "Language: uk\n"
@@ -11,23 +12,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: surveyPlot/ui[2][0][1][1].label
 msgid "Additional options"
-msgstr "Додаткові опції"
+msgstr "Додаткові параметри"
 
 #: surveyPlot/options/box.title
 msgid "Box plot"
-msgstr "Коробка сюжету"
+msgstr "Коробчаста діаграма"
 
 #: surveyPlot/ui[3].label
 msgid "Continuous Plots"
-msgstr "Безперервні сюжети"
+msgstr "Графіки неперервних змінних"
 
 #: surveyPlot/options/freq/count.title
 msgid "Counts"
-msgstr "Кількість"
+msgstr "Частоти"
 
 #: surveyPlot/options/dot.title
 msgid "Data"
@@ -36,42 +37,42 @@ msgstr "Дані"
 #: package/analyses/surveyPlot.menuGroup
 #: surveyPlot/options.menuGroup
 msgid "Exploration"
-msgstr "Розвідка"
+msgstr "Дослідження"
 
 #: surveyPlot/options/labels.title
 #: surveyPlot/ui[2][0][1][0].label
 msgid "Frequency Labels"
-msgstr "Мітки частоти"
+msgstr "Мітки частот"
 
 #: surveyPlot/options/freq.title
 #: surveyPlot/ui[2][0][0][1].label
 msgid "Frequency Type"
-msgstr "Тип частоти"
+msgstr "Тип частот"
 
 #: surveyPlot/options/type/grouped.title
 msgid "Grouped bar"
-msgstr "Згрупований бар"
+msgstr "Згрупована стовпчаста діаграма"
 
 #: surveyPlot/options/group.title
 #: surveyPlot/ui[0][1].label
 msgid "Grouping Variable"
-msgstr "Групування змінних"
+msgstr "Групувальна змінна"
 
 #: surveyPlot/options/hideNA.title
 msgid "Hide missing values"
-msgstr "Приховати відсутні значення"
+msgstr "Приховати пропущені значення"
 
 #: surveyPlot/options/labels/inPlot.title
 msgid "In plot"
-msgstr "В сюжеті"
+msgstr "На графіку"
 
 #: surveyPlot/ui[2].label
 msgid "Nominal / Ordinal Plots"
-msgstr "Номінальні / Порядкові ділянки"
+msgstr "Графіки номінальних / порядкових змінних"
 
 #: surveyPlot/options/labels/onAxis.title
 msgid "On x-axis"
-msgstr "На осі х"
+msgstr "На осі X"
 
 #: surveyPlot/options/freq/perc.title
 msgid "Percentages"
@@ -79,16 +80,16 @@ msgstr "Відсотки"
 
 #: surveyPlot/ui[3][0][0][0].label
 msgid "Plot Elements"
-msgstr "Елементи сюжету"
+msgstr "Елементи графіка"
 
 #: surveyPlot/options/type.title
 #: surveyPlot/ui[2][0][0][0].label
 msgid "Plot Type"
-msgstr "Тип ділянки"
+msgstr "Тип графіка"
 
 #: surveyPlot/options/type/stacked.title
 msgid "Stacked bar"
-msgstr "Багатошаровий бар"
+msgstr "Складена стовпчаста діаграма"
 
 #: package.title
 #: package/analyses/surveyPlot.title
@@ -97,12 +98,12 @@ msgstr "Багатошаровий бар"
 #: surveyPlot/ui.title
 #: surveyPlot/results.title
 msgid "Survey Plots"
-msgstr "Оглядові ділянки"
+msgstr "Графіки опитувань"
 
 #: package/analyses/surveyPlot.menuSubgroup
 #: surveyPlot/options.menuSubgroup
 msgid "surveymv"
-msgstr "опитуванняmv"
+msgstr "surveymv"
 
 #: surveyPlot/options/desc.title
 msgid "Variable description"
@@ -115,4 +116,4 @@ msgstr "Змінні"
 
 #: surveyPlot/options/violin.title
 msgid "Violin"
-msgstr "Скрипка"
+msgstr "Скрипкова діаграма"
